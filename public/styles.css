@@ -1,0 +1,5 @@
+body { font-family: system-ui, Arial; padding: 20px; max-width: 760px; margin: auto; }
+label { display:block; margin: 12px 0; }
+input { padding:6px; width:100%; box-sizing:border-box; }
+button { padding:8px 12px; margin-top:8px; }
+.error { color: white; background: #b00020; padding:8px; border-radius:4px; }
